@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="stylesheet" href="./css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+      <!-- Icons -->
+  <script src="https://kit.fontawesome.com/a2e0e6ad53.js" crossorigin="anonymous"></script>
+    <title>Meu Portfólio</title>
+</head>
+
+<body>
+    <!-- header site ------------------------------------------------------------------------------------->
+    <header>
+       <a href="#home" class="logo">
+        <img src="./img/logo.png" alt="Logo Pedro Omna">
+    </a>
+    
+    <div id="menu-icon" class="bx bx-menu"></div>
+        <ul class="navlist">
+            <li><a href="#home" style="--i:1;">Home</a></li>
+            <li><a href="#Sobre" style="--i:2;">Sobre</a></li>
+            <li><a href="#servicos" style="--i:3;">Serviços</a></li>
+            <li><a href="#portfolio" style="--i:5;">Portfólio</a></li>
+            <li><a href="#contato" style="--i:6;">Contato</a></li>
+        </ul>
+
+    </header>
+
+     <!-- FUNDO ANIMADO -->
+  <div id="particles-js"></div>
+
+    <!-- home section --------------------------------------------------------------------------------------->
+    <section id="home" class="home">
+        <div class="home-content scroll-scale">
+            <h1>👋 Olá! Eu sou Pedro</h1>
+            <div class="change-text">
+                <h3>E eu sou</h3>
+                <h3>
+                    <span class="word">Desenvolvedor&nbsp;Front-end</span>
+                    <span class="word">Técnico &nbsp; Reparador &nbsp;de &nbsp;Pc </span>
+                     <span class="word">Engenheiro &nbsp; de  &nbsp;Prompt&nbsp;de &nbsp;software</span>
+                    <!-- <span class="word">UX/UI&nbsp;Designer</span> -->
+                    <span class="word">Designer&nbsp;Gráfico</span>
+
+                </h3>
+            </div>
+
+            <p>Com uma trajetória de 05 anos em suporte técnico em multinacional e sólida base como Técnico Reparador de PC, transformo meu profundo conhecimento de hardware e sistemas em soluções digitais inovadoras.<br><br>
+
+Atualmente foco em Design Gráfico e Front-end, unindo a experiência de quem resolve problemas críticos de infraestrutura com a criatividade de quem constrói interfaces centradas no usuário.</p>
+
+            <div class="info-box">
+                <div class="email-info">
+                    <!-- <h5>#</h5>
+                    <span>#</span> -->
+                </div>
+
+                <div class="fs-info">
+                    <!-- <h5>#</h5>
+                    <span>#</span> -->
+                </div>
+            </div>
+
+            <div class="btn-box">
+                <!-- <a href="./currículo/Fernando de Jesus Santos Desenvolvedor Front-end.pdf" target="_blank"
+                    class="btn">Download CV</a> -->
+                <a href="#contato" class="btn">Mais info</a>
+            </div>
+          
+            <!-- Botão de Download CV Personalizado -->
+          <div class="cv-download-box">
+    <a href="./curriculo/Pedro_Omna_CV.pdf" download="Pedro_Omna_CV.pdf" class="btn-cv">
+        Baixar CV <i class='bx bxs-download'></i>
+    </a>
+        </div>
+        
+            <!------------------------------- Redes Socias ----------------------------------------------->
+            <div class="social-icons">
+                <a href="https://github.com/pedroomna" target="_blank"><i class="bx bxl-github"></i></a>
+                <a href="https://www.linkedin.com/in/pedroomna/" target="_blank"><i
+                        class="bx bxl-linkedin-square"></i></a>
+                <a href="mailto:pedrodacostaalmeida853@gmail.com"><i class="bx bxs-envelope"></i></a>
+                <!-- <a href="#"><i class='bx bxl-javascript' ></i></a>
+                <a href="#"><i class='bx bxl-html5' ></i></a> -->
+                <!-- <a href="#"><i class='bx bxl-css3' ></i></a> -->
+            </div>
+
+        </div>
+
+        <div class="home-image scroll-scale">
+            <div class="img-box">
+                <img src="./img/perfil 1.png" alt="" class="foto"><!-- classe profisoria não faz parte do codigo-->
+            </div>
+
+            <div class="liquid-shape">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                    width="100%" id="blobSvg">
+                    <path fill="#12f7ff">
+
+                        <animate attributeName="d" dur="20000ms" repeatCount="indefinite" values=" 
+
+                           M360.5,332.5Q250,415,183.5,332.5Q117,250,183.5,167.5Q250,85,360.5,167.5Q471,250,360.5,332.5Z;
+                            
+                         M320.5,291.5Q250,333,169.5,291.5Q89,250,169.5,135Q250,20,320.5,135Q391,250,320.5,291.5Z;
+                            
+                         M373.5,314Q250,378,133,314Q16,250,133,193Q250,136,373.5,193Q497,250,373.5,314Z;
+                            
+                         M293.5,327Q250,404,165.5,327Q81,250,165.5,144Q250,38,293.5,144Q337,250,293.5,327Z;
+                            
+                          M293,373Q250,496,158,373Q66,250,158,172.5Q250,95,293,172.5Q336,250,293,373Z;
+                            
+                        M340.5,337Q250,424,163.5,337Q77,250,163.5,145.5Q250,41,340.5,145.5Q431,250,340.5,337Z;
+
+                            M293.58308,348.46858Q250,446.93716,214.06601,348.46858Q178.13202,250,214.06601,198.67251Q250,147.34501,293.58308,198.67251Q337.16616,250,293.58308,348.46858Z;
+                            
+                            M360.5,332.5Q250,415,183.5,332.5Q117,250,183.5,167.5Q250,85,360.5,167.5Q471,250,360.5,332.5Z;
+                            
+                            ">
+                        </animate>
+                    </path>
+                </svg>
+
+            </div>
+
+            <div class="liquid-shape">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                    width="100%" id="blobSvg">
+                    <path fill="#12f7ff">
+
+                        <animate attributeName="d" dur="20000ms" repeatCount="indefinite" values=" 
+
+                           M360.5,332.5Q250,415,183.5,332.5Q117,250,183.5,167.5Q250,85,360.5,167.5Q471,250,360.5,332.5Z;
+                            
+                         M320.5,291.5Q250,333,169.5,291.5Q89,250,169.5,135Q250,20,320.5,135Q391,250,320.5,291.5Z;
+                            
+                         M373.5,314Q250,378,133,314Q16,250,133,193Q250,136,373.5,193Q497,250,373.5,314Z;
+                            
+                         M293.5,327Q250,404,165.5,327Q81,250,165.5,144Q250,38,293.5,144Q337,250,293.5,327Z;
+                            
+                          M293,373Q250,496,158,373Q66,250,158,172.5Q250,95,293,172.5Q336,250,293,373Z;
+                            
+                        M340.5,337Q250,424,163.5,337Q77,250,163.5,145.5Q250,41,340.5,145.5Q431,250,340.5,337Z;
+
+                            M293.58308,348.46858Q250,446.93716,214.06601,348.46858Q178.13202,250,214.06601,198.67251Q250,147.34501,293.58308,198.67251Q337.16616,250,293.58308,348.46858Z;
+                            
+                            M360.5,332.5Q250,415,183.5,332.5Q117,250,183.5,167.5Q250,85,360.5,167.5Q471,250,360.5,332.5Z;
+                            
+                            ">
+                        </animate>
+                    </path>
+                </svg>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!----------- Sobre Section ------------------------------------------------------------------------------->
+
+    <section id="Sobre" class="about">
+        <div class="img-about scroll-scale">
+            <img src="./img/perfil.png" alt="Sobre">
+            <div class="info-about1">
+                <span>7+</span>
+                <p>Anos de experiência na área da tecnologia</p>
+            </div>
+
+            <div class="info-about2">
+                <span>2 anos</span>
+                <p>como Desenvolvedor web</p>
+            </div>
+
+            <div class="info-about3">
+                <span>60+</span>
+                <p>Marcas Criadas</p>
+            </div>
+        </div>
+
+        <div class="about-content scroll-scale">
+            <span>Deixe-me apresentar</span>
+            <h2>Pedro Omna</h2> 
+
+            <p>Desenvolvedor Front-end com base em engenharia, unindo rigor lógico e criatividade visual. Focado em construir interfaces intuitivas, funcionais e esteticamente envolventes que transformam inovação em experiência do usuário.<br> <br>Atualmente, estou expandindo esse conhecimento com a Engenharia de Computação (UFSC), focando em desenvolvimento de software e inteligência artificial. Paralelamente, atuo como Designer Gráfico, combinando minha paixão por tecnologia com um olhar apurado para a estética e a experiência do usuário. Acredito que a tecnologia mais eficaz é aquela que é funcional e visualmente agradável.
+<br> <br>
+Meu objetivo é criar soluções que não apenas funcionem perfeitamente, mas que também sejam intuitivas e bonitas, utilizando minha formação híbrida para abordar problemas de forma completa: técnica, estratégica e criativa.
+            </p>
+           <!-- <h4>Leia mais!</h4> -->
+            <div class="btn-box">
+                <a href="https://www.linkedin.com/in/pedroomna/" target="_blank" class="btn">LinkedIn </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="servicos" class="servicos-section">
+    <div class="interface">
+        <h2 class="titulo">Meus <span>Serviços</span></h2>
+        <p class="subtitulo">Apresento-vos alguns trabalhos feitos com foco e experiência para a sua satisfação.</p>
+        
+        <div class="cards-container">
+            <div class="servicos-box">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h3>Design de Logo</h3>
+                <p>Crio identidades visuais marcantes e originais para sua marca.</p>
+            </div>
+
+            <div class="servicos-box">
+                <i class="fa-solid fa-video"></i>
+                <h3>Edições de Vídeo</h3>
+                <p>Transformo suas filmagens em conteúdos dinâmicos e envolventes.</p>
+            </div>
+
+            <div class="servicos-box">
+                <i class="fa-solid fa-layer-group"></i>
+                <h3>Criação de Flyers</h3>
+                <p>Desenvolvo flyers e panfletos atraentes para suas promoções.</p>
+            </div>
+
+            <div class="servicos-box">
+                <i class="fa-solid fa-book-open"></i>
+                <h3>Design de Capa</h3>
+                <p>Design de capas para livros, e-books e portfólios digitais.</p>
+            </div>
+
+            <div class="servicos-box">
+                <i class="fa-solid fa-code"></i>
+                <h3>Criação de Sites</h3>
+                <p>Desenvolvo sites modernos, responsivos e otimizados para garantir sua presença digital.</p>
+            </div>
+
+            <div class="servicos-box">
+                <i class="fa-solid fa-address-card"></i>
+                <h3>Cartão de Visita</h3>
+                <p>Design profissional para sua apresentação pessoal e empresarial.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <div id="modal-desenvolvimento-web" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3 class="modal-h3">Desenvolvimento Web</h3>
+                <h6>Sobre Mim</h6>
+                <p class="modal-pg">
+                    Sou um desenvolvedor web apaixonado por criar soluções digitais incríveis. Minha jornada no mundo da
+                    programação começou com a curiosidade de explorar linguagens e tecnologias. Desde então, venho
+                    aprimorando minhas habilidades e buscando inspiração em cada linha de código.</p>
+
+                <h5> Minha Abordagem Técnica</h5>
+
+                <h6>Front-end:</h6>
+                <p class="modal-pg"> Tenho experiência no desenvolvimento front-end e estou estudando a parte de
+                    back-end. Crio
+                    interfaces interativas e funcionais usando HTML, CSS e JavaScript.</p>
+
+                <h6> Responsividade e Acessibilidade:</h6>
+                <p class="modal-pg"> Garanto que meus projetos sejam responsivos, adaptando-se perfeitamente a
+                    diferentes dispositivos. Além disso, preocupo-me com a acessibilidade, tornando a web mais inclusiva
+                    para todos.</p>
+
+                <!-- <h6> Frameworks e Bibliotecas:</h6>
+                <p class="modal-pg"> Utilizo frameworks como React e Angular, além de bibliotecas como jQuery, para
+                    agilizar o desenvolvimento e criar experiências de alta qualidade.</p> -->
+
+                <h5>Portfólio Selecionado</h5><br>
+
+                <h6>Site Galeria de Fotos:</h6>
+                <p class="modal-pg"> Desenvolvi o front-end e ultilização html, css e javascript para uma galeria de
+                    fotos. Foco na usabilidade e na experiência do usuário.</p>
+
+                <!-- <h6>Aplicativo de Gerenciamento de Tarefas:</h6>
+                <p class="modal-pg"> Criei um app usando React Native para ajudar os usuários a organizarem suas tarefas
+                    diárias.</p>
+
+                <h6>Blog Responsivo:</h6>
+                <p class="modal-pg">Transformei um blog estático em um site responsivo, otimizado para SEO e
+                    carregamento rápido.</p> -->
+
+                <h5> Contato</h5>
+                <p class="modal-pg">Estou sempre aberto a novos projetos e desafios. Vamos trabalhar juntos para
+                    transformar ideias em código!</p>
+
+            </div>
+        </div>
+
+    <!----------Habilidades Skill section ---------------------------------------------------------------------------------->
+    <section id="Skills" class="skills">
+        
+
+        <div class="skill-main">
+            <div class="skill-left scroll-scale">
+                <h3>Habilidades Técnicas</h3>
+                <!--------------------------------------------------------------------------------------------------->
+                <div class="skill-bar">
+                    <div class="info">
+                        <p data-descSkill="skill1">TypeScript.js</p>
+                        <p data-descSkill="skill2">65%</p>
+                    </div>
+
+                    <div class="bar">
+                        <span class="typescript"></span>
+                    </div>
+                </div>
+
+                <!--------------------------------------------------------------------------------------------------->
+               
+
+                <!--------------------------------------------------------------------------------------------------->
+                <div class="skill-bar">
+                    <div class="info">
+                        <p data-descSkill="skill1">React.js</p>
+                        <p data-descSkill="skill2">65%</p>
+                    </div>
+
+                    <div class="bar">
+                        <span class="react"></span>
+                    </div>
+                </div>
+
+                <!--------------------------------------------------------------------------------------------------->
+                <!--------------------------------------------------------------------------------------------------->
+            
+                
+                <!--------------------------------------------------------------------------------------------------->
+                <div class="skill-bar">
+                    <div class="info">
+                        <p data-descSkill="skill1">GitHub</p>
+                        <p data-descSkill="skill2">60%</p>
+                    </div>
+
+                    <div class="bar">
+                        <span class="github"></span>
+                    </div>
+                </div>
+
+                <!--------------------------------------------------------------------------------------------------->
+               
+                <!--------------------------------------------------------------------------------------------------->
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>Photoshop</p>
+                        <p>75%</p>
+                    </div>
+
+                    <div class="bar">
+                        <span class="microsoft-azure"></span>
+                    </div>
+                </div>
+                <!--------------------------------------------------------------------------------------------------->
+
+
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>HTML 5</p>
+                        <p>72%</p>
+                    </div>
+
+                    <div class="bar">
+                        <span class="html"></span>
+                    </div>
+                </div>
+                <!--------------------------------------------------------------------------------------------------->
+
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>Figma</p>
+                        <p>70%</p>
+                    </div>
+
+                    <div class="bar">
+                        <span class="figma"></span>
+                    </div>
+                </div>
+                <!--------------------------------------------------------------------------------------------------->
+
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>javascript</p>
+                        <p>50%</p>
+                    </div>
+
+                    <div class="bar">
+                        <span class="javascript"></span>
+                    </div>
+                </div>
+                <!--------------------------------------------------------------------------------------------------->
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>CSS 3</p>
+                        <p>75%</p>
+                    </div>
+
+                    <div class="bar">
+                        <span class="css"></span>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-------Habilidades Skill-right /Altera a porcentagem dos circolo ----------------------------------------------->
+            <div class="skill-right scroll-scale">
+                <h3>Habilidades Profissional</h3>
+                <div class="professional">
+                    <!------------------------------------------------------------------------------------------------------->
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="65"></div>
+                        <div class="text">
+                            <big>65%</big>
+                            <small>Criatividade</small>
+                        </div>
+                    </div>
+                    <!----------------------------------------------------------------------------------------------------------->
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="30"></div>
+                        <div class="text">
+                            <big>30%</big>
+                            <small>Projetos</small>
+                        </div>
+                    </div>
+                    <!--------------------------------------------------------------------------------------------------------------->
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="50"></div>
+                        <div class="text">
+                            <big>50%</big>
+                            <small>Comunicação</small>
+                        </div>
+                    </div>
+
+                    <!--------------------------------------------------------------------------------------------------------------->
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="80"></div>
+                        <div class="text">
+                            <big>80%</big>
+                            <small>Adaptabilidade</small>
+                        </div>
+                    </div>
+
+                  
+                    <!--------------------------------------------------------------------------------------------------------------->
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="70"></div>
+                        <div class="text">
+                            <big>70%</big>
+                            <small>Empatia</small>
+                        </div>
+                    </div>
+
+                    <!--------------------------------------------------------------------------------------------------------------->
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="85"></div>
+                        <div class="text">
+                            <big>85%</big>
+                            <small>Gestão de Tempo</small>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- skill Portfolio section --------------------------------------------------------------------------------------->
+
+   <section id="portfolio" class="portfolio-section">
+    <div class="main-text">
+        <span>Porfólio</span>
+        <h2>Meus Trabalhos</h2>
+        
+    </div>
+    <hr class="linha-personalizada">
+
+ <div class="portfolio-gallery">
+    <button class="nav-btn prev">‹</button>
+    
+    <div class="container">
+        <img src="./img/jor.png" alt="Flyer 1" class="active">
+        <img src="./img/lin.png" alt="Flyer 2">
+        <img src="./img/nan.png" alt="Flyer 3">
+        <img src="./img/ninas.png" alt="Flyer 4">
+        <img src="./img/ren.png" alt="Flyer 5">
+        <img src="./img/pas.png" alt="Flyer 6">
+        <img src="./img/Soire.png" alt="Flyer 6">
+        <img src="./img/bfq.png" alt="Flyer 6">
+        <img src="./img/rabi.png" alt="Flyer 6">
+        <img src="./img/indi.png" alt="Flyer 6">
+        <img src="./img/carli.png" alt="Flyer 6">
+        <img src="./img/bisse.png" alt="Flyer 6">
+        <img src="./img/redeg.png" alt="Flyer 6">
+        <img src="./img/silas.png" alt="Flyer 6">
+        <img src="./img/olhos.png" alt="Flyer 6">
+        <img src="./img/mubelem.png" alt="Flyer 6">
+        <img src="./img/curso.png" alt="Flyer 6">
+        <img src="./img/suze.png" alt="Flyer 6">
+        <img src="./img/mira.png" alt="Flyer 6">
+        <img src="./img/ats.png" alt="Flyer 6">
+        <img src="./img/poetas.jpg" alt="Flyer 6">
+        <img src="./img/yanin.jpg" alt="Flyer 6">
+        <img src="./img/papi.jpg" alt="Flyer 6">
+        <img src="./img/cumu.png" alt="Flyer 6">
+        <img src="./img/versu.png" alt="Flyer 6">
+        <img src="./img/resg.png" alt="Flyer 6">
+        <img src="./img/adn.png" alt="Flyer 6">
+        <img src="./img/marc.png" alt="Flyer 6">
+        <img src="./img/pinto.png" alt="Flyer 6">
+        <img src="./img/danfa.png" alt="Flyer 6">
+        <img src="./img/lum.png" alt="Flyer 6">
+        <img src="./img/maringo.png" alt="Flyer 6">
+        <img src="./img/misia.png" alt="Flyer 6">
+        <img src="./img/ebine.png" alt="Flyer 6">
+        <img src="./img/gospel.png" alt="Flyer 6">
+        <img src="./img/bras.png" alt="Flyer 6">
+        <img src="./img/flo.jpeg" alt="Flyer 6">
+        <img src="./img/jef.png" alt="Flyer 6">
+        <img src="./img/manub.png" alt="Flyer 6">
+        <img src="./img/afr.png" alt="Flyer 6">
+        <img src="./img/mock.png" alt="Flyer 6">
+        <img src="./img/pipa.png" alt="Flyer 6">
+        <img src="./img/ariaga.png" alt="Flyer 6">
+        <img src="./img/anica.png" alt="Flyer 6">
+        
+
+    </div>
+    
+    <button class="nav-btn next">›</button>
+    
+</div>
+</section>
+
+
+
+
+    <!-- ------------Contato section ------------------------------------------------------------------------------>
+
+
+    <section id="localizacao" class="map-section">
+    <div class="main-text" 
+        ><span>ONDE ESTAMOS</span>
+        <h2>Localização e Contato</h2>
+    </div>
+
+    <div class="map-wrapper scroll-scale">
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.463284061553!2d-49.4884351!3d-28.9442085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95222e47400513b7%3A0xe948d5ead4f56e15!2sR.%20S%C3%A1vio%20Costa%20-%20Jardim%20das%20Avenidas%2C%20Ararangu%C3%A1%20-%20SC!5e0!3m2!1spt-BR!2sbr!4v1700000000000" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <div class="business-hours">
+            <h3><i class='bx bx-time-five'></i> Horários</h3>
+            <ul>
+                <li><span>Segunda a Sexta</span> <span>10:00 - 18:00</span></li>
+                <li><span>Sábado</span> <span>09:00 - 12:00</span></li>
+                <li class="closed"><span>Domingo</span> <span>Fechado</span></li>
+            </ul>
+            <div class="address-footer">
+                <p>Rua Sávio Costa, 83 - Jardim das Avenidas</p>
+                <p>Araranguá - SC</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="main-text">
+
+    <span>FAÇA-ME UMA PERGUNTA</span>
+    <h2>Contate-Me</h2>
+</div>
+
+<section id="contato" class="contact">
+        <!-- Redes sociais footer website -->
+        <div class="icons">
+            <div class="icon">
+                <a href="mailto:pedrodacostaalmeida853@gmail.com"><i class="bx bxs-envelope"></i></a>
+            </div>
+
+            <div class="icon">
+                <a href="https://github.com/pedroomna" target="_blank"><i class="bx bxl-github"></i></a>
+            </div>
+
+            <div class="icon">
+                <a href="https://www.linkedin.com/in/pedroomna/" target="_blank"><i
+                        class="bx bxl-linkedin-square"></i></a>
+            </div>
+        </div>
+
+        <div class="btn-box formBtn">
+
+        </div>
+    </section>
+    <div id="chat-button" onclick="toggleChat()">
+    <img src="meufoto.jpg" alt="Pedro Digital">
+</div>
+
+<div id="chat-window">
+    <div class="chat-header">
+        <div class="header-info">
+            <img src="meufoto.jpg" alt="Pedro Digital" class="header-avatar">
+            <div>
+                <strong>Pedro Digital</strong><br>
+                <small>Online</small>
+            </div>
+        </div>
+        <button class="close-btn" onclick="toggleChat()">&times;</button>
+    </div>
+    
+    <div id="chat-messages"></div>
+
+    <div class="chat-input-area">
+        <input type="text" id="user-input" placeholder="Digite sua dúvida..." onkeypress="handleKeyPress(event)">
+        <button onclick="sendMessage()">Enviar</button>
+    </div>
+</div>
+
+    <!-- Lightbox para o Portfolio -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-navigation">
+            <span class="prev-lightbox">&#10094;</span>
+            <span class="next-lightbox">&#10095;</span>
+        </div>
+    </div>
+
+    <!-- footer website -->
+    <footer>
+
+
+        <p>&copy; <span class="year">2026</span> Desenvolvido by Pedro Omna | Todos os direitos reservados.</p>
+        <a href="#home"><i class="bx bxs-chevrons-up"></i></a>
+    </footer>
+
+    <script src="./javascript/mixitup.min.js"></script>
+    <script src="./javascript/script.js"></script>
+
+    <!-- PARTICLES LIB (OBRIGATÓRIO) -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+
+   <script src="./javascript/main.js"></script>
+
+    
+</body>
+
+</html>
